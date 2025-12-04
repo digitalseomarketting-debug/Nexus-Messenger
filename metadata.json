@@ -1,0 +1,8 @@
+{
+  "name": "Nexus Messenger",
+  "description": "A secure, feature-rich messaging application with AI integration, voice/video call simulations, and end-to-end encryption concepts.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
